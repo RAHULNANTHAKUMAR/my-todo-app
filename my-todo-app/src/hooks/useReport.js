@@ -38,17 +38,22 @@ export function useReport(todos, reportRange, now) {
     const isInRange = (todo) => {
         const dueAt = new Date(todo.dueAt);
 
+        // Cap all future-looking reports to "Today" to prevent showing future tasks
+        // (Performance Report = What have I done so far?)
+
         if (reportRange === "today") {
             return dueAt >= startOfToday && dueAt < endOfToday;
         }
         if (reportRange === "week") {
-            return dueAt >= startOfWeek && dueAt < endOfWeek;
+            // Start of week -> End of Today
+            return dueAt >= startOfWeek && dueAt < endOfToday;
         }
         if (reportRange === "month") {
-            return dueAt >= startOfMonth && dueAt < endOfMonth;
+            // Start of month -> End of Today
+            return dueAt >= startOfMonth && dueAt < endOfToday;
         }
         if (reportRange === "year") {
-            return dueAt >= startOfYear && dueAt < endOfYear;
+            return dueAt >= startOfYear && dueAt < endOfToday;
         }
         return true;
     };
