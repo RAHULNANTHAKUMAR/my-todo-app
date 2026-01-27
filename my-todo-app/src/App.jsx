@@ -4,7 +4,7 @@ import TodoInput from "./components/TodoInput";
 import DeleteTodo from "./components/DeleteTodo";
 import { useReport } from "./hooks/useReport";
 import ReportPanel from "./components/ReportPanel";
-import StatsBar from "./components/statsBar";
+import StatsBar from "./components/StatsBar";
 import { useTodos } from "./hooks/useTodos";
 import {
   downloadTodayPDF,
