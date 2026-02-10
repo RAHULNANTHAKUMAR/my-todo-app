@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://manuraj05.github.io/my-todo-app",
+  "homepage": "https://RAHULNANTHAKUMAR.github.io/my-todo-app",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
